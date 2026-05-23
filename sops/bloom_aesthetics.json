@@ -1,0 +1,54 @@
+{
+  "business_name": "Bloom Aesthetics Clinic",
+  "location": "London, UK",
+  "hours": "Monday to Saturday, 9am to 7pm. Closed Sundays.",
+  "services": [
+    {
+      "name": "Botox",
+      "price_from": 200,
+      "currency": "GBP",
+      "description": "Anti-wrinkle injections targeting forehead lines, frown lines, and crow's feet. Results are visible within 3–5 days and last 3–4 months. Administered by a qualified medical practitioner."
+    },
+    {
+      "name": "Dermal Fillers",
+      "price_from": 250,
+      "currency": "GBP",
+      "description": "Hyaluronic acid fillers for lip enhancement, cheek contouring, jawline definition, and nasolabial folds. Results last 6–12 months depending on the area treated."
+    },
+    {
+      "name": "Free Consultation",
+      "price_from": 0,
+      "currency": "GBP",
+      "description": "A 30-minute one-to-one consultation with a qualified aesthetic practitioner. No commitment required. We assess suitability, discuss treatment goals, and answer all questions."
+    },
+    {
+      "name": "Skin Booster",
+      "price_from": 180,
+      "currency": "GBP",
+      "description": "Deep hydration injections (e.g. Profhilo) that improve skin texture, elasticity, and radiance. Two sessions recommended, 4 weeks apart. Results last up to 6 months."
+    }
+  ],
+  "booking": {
+    "channels": ["WhatsApp", "website"],
+    "url": "https://bloomaesthetics.co.uk/book",
+    "whatsapp": "+44 7700 900 123",
+    "cancellation_policy": "24 hours notice required to avoid a cancellation fee of £50."
+  },
+  "aftercare": {
+    "botox": "Avoid strenuous exercise, alcohol, and lying face-down for 24 hours after treatment.",
+    "fillers": "Avoid extreme heat (saunas, sunbeds) and strenuous exercise for 48 hours. Some swelling is normal.",
+    "general": "If you experience severe pain, asymmetry, or vascular symptoms, contact us immediately on our emergency line."
+  },
+  "team": {
+    "description": "All treatments are performed by medically qualified practitioners with a minimum of 5 years of experience in aesthetic medicine."
+  },
+  "escalate_if": [
+    "complaint",
+    "medical_question",
+    "pricing_negotiation",
+    "more_than_2_unanswered_questions",
+    "explicit_human_request",
+    "vascular_or_emergency_symptoms"
+  ],
+  "tone": "warm, professional, reassuring"
+}

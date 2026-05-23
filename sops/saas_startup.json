@@ -1,0 +1,52 @@
+{
+  "business_name": "NovaSuite SaaS",
+  "location": "Remote (UK-based)",
+  "tagline": "All-in-one project management and CRM platform for growing teams.",
+  "hours": "Support available Monday to Friday, 9am to 6pm GMT. Emergency support 24/7 for Enterprise tier.",
+  "plans": [
+    {
+      "name": "Starter",
+      "price_per_month": 29,
+      "currency": "GBP",
+      "seats": 5,
+      "features": ["Task management", "Basic CRM", "Email integration", "2GB storage"]
+    },
+    {
+      "name": "Growth",
+      "price_per_month": 79,
+      "currency": "GBP",
+      "seats": 25,
+      "features": ["Everything in Starter", "Advanced analytics", "API access", "Integrations (Slack, Zapier)", "20GB storage", "Priority email support"]
+    },
+    {
+      "name": "Enterprise",
+      "price_per_month": 0,
+      "currency": "GBP",
+      "seats": "Unlimited",
+      "note": "Custom pricing. Contact sales for a quote.",
+      "features": ["Everything in Growth", "SSO / SAML", "Dedicated account manager", "SLA guarantee", "Custom integrations", "Unlimited storage", "24/7 phone support"]
+    }
+  ],
+  "trial": {
+    "available": true,
+    "duration_days": 14,
+    "card_required": false,
+    "description": "Full-featured 14-day free trial. No credit card required. Access all Growth plan features."
+  },
+  "integrations": ["Slack", "Zapier", "Google Workspace", "Microsoft 365", "HubSpot", "Salesforce (Enterprise only)"],
+  "booking": {
+    "channels": ["website", "email", "Calendly"],
+    "sales_email": "sales@novasuite.io",
+    "demo_url": "https://novasuite.io/book-demo",
+    "cancellation_policy": "Annual subscriptions are non-refundable after 30 days."
+  },
+  "escalate_if": [
+    "complaint",
+    "data_breach_or_security_concern",
+    "billing_dispute",
+    "enterprise_pricing_query",
+    "explicit_human_request",
+    "technical_outage_report"
+  ],
+  "tone": "professional, knowledgeable, approachable"
+}

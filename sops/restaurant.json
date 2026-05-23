@@ -1,0 +1,47 @@
+{
+  "business_name": "Bella Cucina Restaurant",
+  "location": "Manchester, UK",
+  "hours": "Tuesday to Sunday, 12pm to 10pm. Closed Mondays.",
+  "cuisine": "Contemporary Italian — wood-fired pizzas, fresh pasta, and seasonal specials.",
+  "services": [
+    {
+      "name": "Table Reservation",
+      "price_from": 0,
+      "currency": "GBP",
+      "description": "Book a table for 2 to 12 guests. Walk-ins welcome subject to availability."
+    },
+    {
+      "name": "Private Dining",
+      "price_from": 500,
+      "currency": "GBP",
+      "description": "Exclusive use of our private dining room for groups of 12–30. Set menu required. Minimum spend applies."
+    },
+    {
+      "name": "Takeaway",
+      "price_from": 0,
+      "currency": "GBP",
+      "description": "Full menu available for collection. Order via phone or our website. 30–45 minute wait time."
+    }
+  ],
+  "menu": {
+    "starters_from": 7,
+    "mains_from": 14,
+    "desserts_from": 6,
+    "note": "Full menu available at our website. Seasonal specials change weekly. Vegetarian, vegan, and gluten-free options available — please inform staff of dietary requirements when booking."
+  },
+  "booking": {
+    "channels": ["phone", "website", "email"],
+    "phone": "+44 161 900 1234",
+    "email": "reservations@bellacucina.co.uk",
+    "url": "https://bellacucina.co.uk/book",
+    "cancellation_policy": "Cancellations must be made at least 48 hours in advance for groups of 6 or more. A £10 per head deposit is required for parties of 8+."
+  },
+  "escalate_if": [
+    "complaint",
+    "allergy_or_dietary_emergency",
+    "pricing_negotiation",
+    "explicit_human_request",
+    "large_group_booking_over_12"
+  ],
+  "tone": "warm, hospitable, friendly"
+}

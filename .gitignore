@@ -1,0 +1,34 @@
+# Environment variables (contains sensitive API keys)
+.env
+
+# Python virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Python compiled files / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs and auto-generated session data
+logs/*.json
+# But keep the logs directory itself in git tracking
+!logs/.gitkeep
+
+# IDEs and editors configuration
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
